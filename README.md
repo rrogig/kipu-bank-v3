@@ -8,7 +8,7 @@ La presente versión agrega composabilidad DeFi mediante un mecanismo de swap ma
 
 ---
 
-## ✅ Nota Importante sobre Despliegue en Sepolia
+## Nota Importante sobre Despliegue en Sepolia
 
 **Para desplegar en testnet (Sepolia), se usan direcciones dummy porque Uniswap V2 no existe de forma nativa.  
 La funcionalidad del swap fue implementada manualmente según lo solicitado, siguiendo el modelo de AMM x*y=k.  
