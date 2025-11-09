@@ -46,7 +46,7 @@ La contabilidad del banco se lleva **exclusivamente en USDC**, garantizando lím
 
 # 2. Mejoras Implementadas y Justificación
 
-### ### 2.1. Integración con Uniswap V2 (Swap Manual)
+### 2.1. Integración con Uniswap V2 (Swap Manual)
 Se implementó un módulo en línea que replica el comportamiento de Uniswap V2 sin utilizar el router.  
 Esto permite comprender y demostrar:
 
@@ -94,7 +94,7 @@ El contrato mantiene:
 - Errores personalizados  
 - Checks-effects-interactions  
 
-Esto garantiza continuidad entre versiones y cumplimiento total de la consigna.
+Esto garantiza continuidad entre versiones y que la consigna se cumpla completamente
 
 ---
 
@@ -114,10 +114,15 @@ constructor(
 Parámetros recomendados para despliegue en Sepolia
 
 Dado que Uniswap V2 no existe de forma nativa:
+
 _factory:     0x0000000000000000000000000000000000000001
+
 _USDC:        0x0000000000000000000000000000000000000002
+
 _WETH:        0x0000000000000000000000000000000000000003
+
 _bankCapUSDC: 1000000
+
 admin:        <tu dirección>
 
 # 4. Notas de Diseño y Trade Offs
@@ -139,21 +144,17 @@ Esto es más extenso y requiere cuidado adicional, pero ofrece transparencia tot
 
 Se eligió USDC como unidad interna por:
 
-Estabilidad del valor
+- Estabilidad del valor
 
-Límite global consistente
+- Límite global consistente
 
-Alineación con protocolos reales de lending / vault
+- Alineación con protocolos reales de lending / vault
 
-Facilidad para el usuario
+- Facilidad para el usuario
 
 ## 4.3 Despliegue limitado en Sepolia
 
-Dado que Uniswap V2 no existe de forma nativa:
-
-El contrato es completamente funcional,
-
-Pero los swaps requieren infraestructura adicional para pruebas completas.
+Como ya fue aclarado antes, dado que Uniswap V2 no existe de forma nativa, el contrato es completamente funcional pero los swaps requieren infraestructura adicional para pruebas completas.
 
 # 5. Objetivos logrados
 
